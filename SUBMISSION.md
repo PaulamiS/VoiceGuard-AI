@@ -4,7 +4,7 @@
 **Candidate Name:** Paulami Sahu  
 **Institution & Roll Identifier:** VIT Vellore | 23BAI0020  
 **GitHub Repository Link:** [https://github.com/PaulamiS/VoiceGuard-AI.git]  
-**Target Commit Hash:** [469441405712131aa39cef20be7b980b468fbbb8]
+**Target Commit Hash:** [3580b0cc59978e53cc4c2e2a0701622b2c82bb5c]
 
 ## 1. Problem Definition
 
